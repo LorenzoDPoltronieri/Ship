@@ -1,72 +1,33 @@
-\## Como abrir o projeto
+# Diário do SHIP
 
-cd $HOME\\SHIP
-
-.\\.venv\\Scripts\\Activate.ps1
-
+## Como abrir o projeto
+cd $HOME\SHIP
+.\.venv\Scripts\Activate.ps1
 git status
 
+## Fase 0: ambiente
+- O que é um venv e por que usei:
+- Por que o .env está no .gitignore:
+- Erro que apareci e como resolvi:
 
+## Fase 1: conhecendo a rede
+- Minha rede (CIDR):
+- Diferença entre IP e MAC:
+- Por que o arp -a não mostrou meu celular:
+- Por que o ARP só funciona dentro da rede:
 
-\\\\IP da casa
+## Fase 2: scanner
+- Por que precisa de administrador:
+- Por que o resultado vem em pares (enviado, recebido):
+- O que mudou com timeout 0.1 e 10:
+- O que o lambda faz:
+- Regra do recuo (indentação) no Python:
+- Erros: NameError (spr/srp, recebidos), KeyError (fabricante), sem Wi-Fi
+- Por que testar MAC aleatório antes de buscar o fabricante:
+- Quando o /24 daria errado:
 
-
-
-192.168.100.0/24
-
-
-
-É isso que o scanner vai usar na Fase 2.
-
-
-
-192.168.100.1         e0-4b-a6-9a-a9-ca     dinâmico  / ROTEADOR
-
-192.168.100.87        f6-22-b0-dc-98-40     dinâmico  / Meu telefone
-
-192.168.100.44        a8-16-9d-d1-2a-76     dinâmico  / ?????
-
-192.168.100.9         dc-4e-f4-0a-e6-03     dinâmico  / ?????
-
-
-
-
-
-
-
-O arp -a só mostra aparelhos com quem o PC já conversou. Por isso o SHIP vai gritar pra rua inteira em vez de olhar a agenda: assim ele acha todo mundo, até quem nunca falou com o PC.
-
-
-
-\##Subir o Diário
-
-git add DIARIO.md
-
-git commit -m "Diario: Fase 1, mapeamento manual da rede"
-
-git push
-
-
-
-
-
-Com o time out 10 apareceu mais 2 ips
-
-
-
-Aparelhos em modo economia de energia podem não responder ao scan, realizado o teste com o próprio telefone.
-
-
-
-
-
-\###############################################################################
-
-
-
-A ordenação dos Ips em Python não é funcional porque a mesma olha caractere por caractere, assim em um exempor o 25 vira antes do numero 3 em uma ordem. 
-
-
-
-
-
+## Fase 3: banco de dados
+- Por que o MAC é a chave e não o IP:
+- O que é SQL Injection e como o ? evita:
+- O que acontece sem o con.commit():
+- Diferença entre primeira_vez e ultima_vez depois da 2ª execução:

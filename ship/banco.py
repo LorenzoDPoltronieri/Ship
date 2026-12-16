@@ -40,3 +40,11 @@ def registrar(con: sqlite3.Connection, disp: dict) -> bool:
     )
     con.commit()
     return False
+
+def banco_vazio(con):
+    return con.execute("SELECT COUNT(*) FROM dispositivos").fetchone()[0] == 0
+
+
+def marcar_todos_confiaveis(con):
+    con.execute("UPDATE dispositivos SET confiavel = 1")
+    con.commit()
